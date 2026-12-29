@@ -1,0 +1,74 @@
+{
+  "version": 1,
+  "checked": "2026-12-29",
+  "taxYear": "2026-27",
+  "equityExempt": 125000,
+  "ltRate": 0.125,
+  "stEquityRate": 0.2,
+  "cess": 0.04,
+  "limit80c": 150000,
+  "limitNps": 50000,
+  "longMonthsEquity": 12,
+  "longMonthsForeign": 24,
+  "unverified": [
+    "US shares: 24 months to count as long term, and 12.5% tax"
+  ],
+  "dates": [
+    {
+      "id": "adv1",
+      "label": "Advance tax, 1st instalment",
+      "date": "2026-06-15",
+      "note": "Needed only if your tax for the year, after TDS, will be over ₹10,000.",
+      "confirm": false,
+      "remind": true
+    },
+    {
+      "id": "adv2",
+      "label": "Advance tax, 2nd instalment",
+      "date": "2026-09-15",
+      "note": "Needed only if your tax for the year, after TDS, will be over ₹10,000.",
+      "confirm": false,
+      "remind": true
+    },
+    {
+      "id": "adv3",
+      "label": "Advance tax, 3rd instalment",
+      "date": "2026-12-15",
+      "note": "Needed only if your tax for the year, after TDS, will be over ₹10,000.",
+      "confirm": false,
+      "remind": true
+    },
+    {
+      "id": "adv4",
+      "label": "Advance tax, last instalment",
+      "date": "2027-03-15",
+      "note": "Needed only if your tax for the year, after TDS, will be over ₹10,000.",
+      "confirm": false,
+      "remind": true
+    },
+    {
+      "id": "yearend",
+      "label": "Last day to book gains or losses this year",
+      "date": "2027-03-31",
+      "note": "Sales after this fall in the next tax year.",
+      "confirm": false,
+      "remind": true
+    },
+    {
+      "id": "itr",
+      "label": "Last day to file your return",
+      "date": "2027-07-31",
+      "note": "A placeholder: salaried filers kept 31 July under the old law. The exact date for returns due in 2027 is not confirmed.",
+      "confirm": true,
+      "remind": true
+    },
+    {
+      "id": "revise",
+      "label": "Last day to revise it",
+      "date": "2028-03-31",
+      "note": "Under the new Act a revised return is allowed for 12 months after the tax year ends. A fee applies after the first 9 months.",
+      "confirm": true,
+      "remind": true
+    }
+  ]
+}
